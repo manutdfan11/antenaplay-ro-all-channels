@@ -58,30 +58,6 @@ NHL | Minnesota Wild vs. Chicago Blackhawks LIVE on NHL AntenaPlay
 Formula 1 LIVE on AntenaPLAY
 
 
-Qatar Grand Prix Schedule:
-
-
-![alt link](https://i.supaimg.com/9132c6b5-1ae8-4ad3-95f7-b0f044851fda/ac7937bd-445f-40ef-a075-10bff77197a5.png)
-
-
-
-Friday:
-
-Practice 1 – Formula 1 AntenaPlay
-
-Practice 2 – Formula 1 AntenaPlay
-
-Saturday:
-
-Practice 3 – Formula 1 AntenaPlay
-
-Qualifying – Antena 3 CNN,Formula 1 AntenaPlay
-
-Sunday:
-
-Race – Antena 3 CNN, Formula 1 AntenaPlay
-
-
 
 
 ![alt link](https://assets.antenaplay.ro/2026/09/28/rAWdJT2iDkf7ZJA8ypFe.png)
@@ -89,25 +65,3 @@ Race – Antena 3 CNN, Formula 1 AntenaPlay
 
 
 Formula 2 LIVE on AntenaPLAY
-
-
-Qatar Grand Prix Schedule:
-
-
-![alt link](https://i.supaimg.com/9132c6b5-1ae8-4ad3-95f7-b0f044851fda/ed859d13-81c3-4685-bd96-8de2ff35089a.png)
-
-
-
-Friday:
-
-Practice – Formula 2 AntenaPlay
-
-Qualifying – Formula 2 AntenaPlay
-
-Saturday:
-
-Sprint – Formula 2 AntenaPlay
-
-Sunday:
-
-Race – Formula 2 AntenaPlay
