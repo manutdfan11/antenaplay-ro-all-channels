@@ -5,7 +5,7 @@ In this m3u playlist u can find all TV Channels from the romanian online platfor
 
 
 
-![alt link](https://assets.antenaplay.ro/2026/11/19/JEynRBRicOScyQxRZ0m4.png)
+![alt link](https://assets.antenaplay.ro/2026/11/28/BPxVRpvnmmPaEjtASDJI.png)
 
 
 
