@@ -33,20 +33,20 @@ Spain vs Uzbekistan LIVE on FIFA U-17 World Cup 2 AntenaPlay
 
 
 
-![alt link](https://assets.antenaplay.ro/2026/10/03/V6nBSm61YQvzZQDa0o4R.png)
+![alt link](https://assets.antenaplay.ro/2026/11/29/L4EOT1KnfCl0Hub3fPh1.png)
 
 
 
-NHL LIVE on AntenaPLAY
+ITTF Mixed Team World Cup Chengdu 2026 LIVE on AntenaPLAY
 
 
-Program for the game:
+Program for the games that the National Team of Romania has:
 
 
-![alt link](https://i.supaimg.com/9132c6b5-1ae8-4ad3-95f7-b0f044851fda/5034fd34-eb58-41bd-a751-842ed59cf318.png)
+![alt link](https://assets.antenaplay.ro/2026/11/30/qTaf7HrtmWUc2iuHovIQ.jpg)
 
 
-NHL | Minnesota Wild vs. Chicago Blackhawks LIVE on NHL AntenaPlay
+ITTF Mixed Team World Cup Chengdu 2026 | Egypt vs. Romania LIVE on ITTF Mixed Team World Cup Chengdu 2026 Masa 4 AntenaPlay
 
 
 
