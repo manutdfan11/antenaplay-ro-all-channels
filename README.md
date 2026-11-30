@@ -12,24 +12,24 @@ In this m3u playlist u can find all TV Channels from the romanian online platfor
 FIFA U-17 World Cup Qatar 2026 LIVE on AntenaPLAY
 
 
-Program for the Quarter-finals games:
+Program for the Round of 32 games:
 
 
 
-![alt link](https://i.supaimg.com/9132c6b5-1ae8-4ad3-95f7-b0f044851fda/721a36b0-e776-475a-af66-e646ad3778a9.png)
+![alt link](https://i.supaimg.com/9132c6b5-1ae8-4ad3-95f7-b0f044851fda/31fdfd44-bd7d-4d55-aede-2824df804672.png)
 
 
 
-Italy vs Tadjikistan LIVE on FIFA U-17 World Cup 1 AntenaPlay
+Australia vs Senegal LIVE on FIFA U-17 World Cup 1 AntenaPlay
 
 
-Brazil vs Mozambique LIVE on FIFA U-17 World Cup 2 AntenaPlay
+Senegal vs China LIVE on FIFA U-17 World Cup 2 AntenaPlay
 
 
-Mexico vs Argentina LIVE on FIFA U-17 World Cup 1 AntenaPlay
+Egypt vs Columbia LIVE on FIFA U-17 World Cup 1 AntenaPlay
 
 
-Spain vs Uzbekistan LIVE on FIFA U-17 World Cup 2 AntenaPlay
+France vs Uganda LIVE on FIFA U-17 World Cup 2 AntenaPlay
 
 
 
@@ -43,10 +43,10 @@ ITTF Mixed Team World Cup Chengdu 2026 LIVE on AntenaPLAY
 Program for the games that the National Team of Romania has:
 
 
-![alt link](https://assets.antenaplay.ro/2026/11/30/qTaf7HrtmWUc2iuHovIQ.jpg)
+![alt link](https://assets.antenaplay.ro/2026/11/30/mxdyiJcirNVVoulWC0JC.webp)
 
 
-ITTF Mixed Team World Cup Chengdu 2026 | Egypt vs. Romania LIVE on ITTF Mixed Team World Cup Chengdu 2026 Masa 4 AntenaPlay
+ITTF Mixed Team World Cup Chengdu 2026 | Germany vs. Romania LIVE on ITTF Mixed Team World Cup Chengdu 2026 Masa 4 AntenaPlay
 
 
 
