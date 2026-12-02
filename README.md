@@ -52,7 +52,7 @@ ITTF Mixed Team World Cup Chengdu 2026 | Romania – Australia, miercuri, 2 Dece
 
 ITTF Mixed Team World Cup Chengdu 2026 | Romania – Slovakia, Wednesday, 2 December, ora 13:30 LIVE on ITTF Mixed Team World Cup Chengdu 2026 Masa 3 AntenaPlay
 
-ITTF Mixed Team World Cup Chengdu 2026 | Romania – Poland, Thursday, 3 December, ora 06:00
+ITTF Mixed Team World Cup Chengdu 2026 | Romania – Poland, Thursday, 3 December, ora 06:00 LIVE on ITTF Mixed Team World Cup Chengdu 2026 Masa 4 AntenaPlay
 
 ITTF Mixed Team World Cup Chengdu 2026 | Romania – Russia, Friday, 4 December, ora 04:00.
 
