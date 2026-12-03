@@ -49,7 +49,7 @@ ITTF Mixed Team World Cup Chengdu 2026 | Romania – Russia, Friday, 4 December,
 
 
 
-![alt link](https://assets.antenaplay.ro/2026/11/23/c8ct3RfUTgZ3nX3uuaYu.png)
+![alt link](https://assets.antenaplay.ro/2026/11/30/OJEepsrUvFKgAbgyN9SJ.png)
 
 
 
@@ -59,8 +59,55 @@ Formula 1 LIVE on AntenaPLAY
 
 
 
-![alt link](https://assets.antenaplay.ro/2026/09/28/rAWdJT2iDkf7ZJA8ypFe.png)
+![alt link](https://i.supaimg.com/9132c6b5-1ae8-4ad3-95f7-b0f044851fda/bf22fc12-ee2f-4e6f-ac5a-49d3fc425cf6.png)
 
+
+
+Abu Dhabi Grand Prix Schedule:
+
+Friday
+
+Practice 1 (Formula 1 AntenaPlay)
+
+Practice 2 (Formula 1 AntenaPlay)
+
+Saturday
+
+Practice 3 (Formula 1 AntenaPlay)
+
+Qualifying (Antena 3 CNN and Formula 1 AntenaPlay)
+
+Sunday
+
+The Race (Antena 1 and Formula 1 AntenaPlay)
+
+
+
+
+![alt link](https://assets.antenaplay.ro/2026/11/30/xu2cvB21sfAzp0utYsOj.png)
 
 
 Formula 2 LIVE on AntenaPLAY
+
+
+
+
+![alt link](https://i.supaimg.com/9132c6b5-1ae8-4ad3-95f7-b0f044851fda/17909dfd-d4b4-48d9-922c-2b31d3af9f0c.png)
+
+
+
+Abu Dhabi Grand Prix Schedule:
+
+Friday
+
+Practice 1 (Formula 2 AntenaPlay)
+
+Qualifying (Formula 2 AntenaPlay)
+
+Saturday
+
+Sprint (Formula 2 AntenaPlay)
+
+Sunday
+
+The Race (Formula 2 AntenaPlay)
