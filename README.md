@@ -12,24 +12,24 @@ In this m3u playlist u can find all TV Channels from the romanian online platfor
 FIFA U-17 World Cup Qatar 2026 LIVE on AntenaPLAY
 
 
-Program for the Round of 32 games:
+Program for the Round of 16 games:
 
 
 
-![alt link](https://i.supaimg.com/9132c6b5-1ae8-4ad3-95f7-b0f044851fda/31fdfd44-bd7d-4d55-aede-2824df804672.png)
+![alt link](https://i.supaimg.com/9132c6b5-1ae8-4ad3-95f7-b0f044851fda/98b99c90-cc4d-439d-a9a2-eb06425417bd.png)
 
 
 
-Australia vs Senegal LIVE on FIFA U-17 World Cup 1 AntenaPlay
+Italy vs Belgium LIVE on FIFA U-17 World Cup 1 AntenaPlay
 
 
-Senegal vs China LIVE on FIFA U-17 World Cup 2 AntenaPlay
+Croatia vs Argentina LIVE on FIFA U-17 World Cup 2 AntenaPlay
 
 
-Egypt vs Columbia LIVE on FIFA U-17 World Cup 1 AntenaPlay
+Brazil vs Morocco LIVE on FIFA U-17 World Cup 1 AntenaPlay
 
 
-France vs Uganda LIVE on FIFA U-17 World Cup 2 AntenaPlay
+Spain vs Ireland LIVE on FIFA U-17 World Cup 2 AntenaPlay
 
 
 
