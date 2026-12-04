@@ -16,20 +16,20 @@ Program for the Round of 16 games:
 
 
 
-![alt link](https://i.supaimg.com/9132c6b5-1ae8-4ad3-95f7-b0f044851fda/98b99c90-cc4d-439d-a9a2-eb06425417bd.png)
+![alt link](https://i.supaimg.com/9132c6b5-1ae8-4ad3-95f7-b0f044851fda/0e739e24-6d6b-490b-badb-01201e2922f6.png)
 
 
 
-Italy vs Belgium LIVE on FIFA U-17 World Cup 1 AntenaPlay
+Mali vs Venezuela LIVE on FIFA U-17 World Cup 1 AntenaPlay
 
 
-Croatia vs Argentina LIVE on FIFA U-17 World Cup 2 AntenaPlay
+Greece vs Senegal LIVE on FIFA U-17 World Cup 2 AntenaPlay
 
 
-Brazil vs Morocco LIVE on FIFA U-17 World Cup 1 AntenaPlay
+Serbia vs France LIVE on FIFA U-17 World Cup 1 AntenaPlay
 
 
-Spain vs Ireland LIVE on FIFA U-17 World Cup 2 AntenaPlay
+Japan vs Columbia LIVE on FIFA U-17 World Cup 2 AntenaPlay
 
 
 
@@ -41,12 +41,6 @@ ITTF Mixed Team World Cup Chengdu 2026 LIVE on AntenaPLAY
 
 
 Program for the games that the National Team of Romania has:
-
-
-![alt link](https://assets.antenaplay.ro/2026/11/30/mxdyiJcirNVVoulWC0JC.webp)
-
-ITTF Mixed Team World Cup Chengdu 2026 | Romania – Russia, Friday, 4 December, ora 04:00 LIVE on ITTF Mixed Team World Cup Chengdu 2026 Masa 4 AntenaPlay.
-
 
 
 ![alt link](https://assets.antenaplay.ro/2026/11/30/OJEepsrUvFKgAbgyN9SJ.png)
