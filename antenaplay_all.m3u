@@ -143,7 +143,7 @@ https://stream1.antenaplay.ro/as/AS.ro/chunklist.m3u8
 #EXTINF:-1 tvg-id="NBAAntenaPlay.ro@SD",NBA AntenaPlay
 https://stream1.antenaplay.ro/promo/nba-meci/chunklist.m3u8
 #EXTINF:-1 tvg-id="NHLAntenaPlay.ro@SD",NHL AntenaPlay
-https://live77cdn2.antenaplay.ro/live2_srt6/live2_srt6.m3u8
+https://stream1.antenaplay.ro/promo/nhl-05-0612/chunklist.m3u8
 #EXTINF:-1 tvg-id="Formula1AntenaPlay.ro@SD",Formula 1 AntenaPlay
 https://stream1.antenaplay.ro/promo/formula-1-abu-dhabi-04-0612/chunklist.m3u8
 #EXTINF:-1 tvg-id="Formula2AntenaPlay.ro@SD",Formula 2 AntenaPlay
