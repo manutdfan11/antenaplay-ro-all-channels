@@ -43,6 +43,15 @@ ITTF Mixed Team World Cup Chengdu 2026 LIVE on AntenaPLAY
 Program for the games that the National Team of Romania has:
 
 
+![alt link](https://assets.antenaplay.ro/2026/12/05/Z7RfIdGxZxlVUSu6q7yW.jpg)
+
+
+
+ITTF Mixed Team World Cup Chengdu 2026 | Great Britain vs. Romania LIVE on ITTF Mixed Team World Cup Chengdu 2026 Masa 2 AntenaPlay
+
+
+
+
 ![alt link](https://assets.antenaplay.ro/2026/11/30/OJEepsrUvFKgAbgyN9SJ.png)
 
 
