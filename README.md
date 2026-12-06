@@ -32,22 +32,29 @@ Serbia vs France LIVE on FIFA U-17 World Cup 1 AntenaPlay
 Japan vs Columbia LIVE on FIFA U-17 World Cup 2 AntenaPlay
 
 
+![alt link](https://assets.antenaplay.ro/2026/12/03/83fBx3RRDTwXpdvqtDLm.jpg)
+
+
+
+
+EURO 2028 qualifying draw LIVE on AntenaPLAY
+
+
+TV stations that show in Romania:
+
+19:00 LIVE on Antena 1, Digi Sport 1
+
+Online platforms that show the draw în Romania:
+
+19:00 LIVE on Tragerea la sorti a preliminariilor EURO 2028 AntenaPlay (AntenaPLAY)
+
+
 
 ![alt link](https://assets.antenaplay.ro/2026/11/29/L4EOT1KnfCl0Hub3fPh1.png)
 
 
 
 ITTF Mixed Team World Cup Chengdu 2026 LIVE on AntenaPLAY
-
-
-Program for the games that the National Team of Romania has:
-
-
-![alt link](https://assets.antenaplay.ro/2026/12/05/Z7RfIdGxZxlVUSu6q7yW.jpg)
-
-
-
-ITTF Mixed Team World Cup Chengdu 2026 | Great Britain vs. Romania LIVE on ITTF Mixed Team World Cup Chengdu 2026 Masa 2 AntenaPlay
 
 
 
