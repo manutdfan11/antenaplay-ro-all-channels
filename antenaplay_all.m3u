@@ -39,12 +39,6 @@ https://nosignal1.antenaplay.ro/hls/dzi-int-hd/index.m3u8
 https://nosignal1.antenaplay.ro/hls/fb-hits-sd/index.m3u8
 #EXTINF:-1 tvg-id="ITTFMixedTeamWorldCupChengdu2026Masa1AntenaPlay.ro@SD",ITTF Mixed Team World Cup Chengdu 2026 Masa 1 AntenaPlay
 https://live77cdn2.antenaplay.ro/live2_srt/live2_srt.m3u8
-#EXTINF:-1 tvg-id="ITTFMixedTeamWorldCupChengdu2026Masa2AntenaPlay.ro@SD",ITTF Mixed Team World Cup Chengdu 2026 Masa 2 AntenaPlay
-https://live77cdn2.antenaplay.ro/live2_srt2/live2_srt2.m3u8
-#EXTINF:-1 tvg-id="ITTFMixedTeamWorldCupChengdu2026Masa3AntenaPlay.ro@SD",ITTF Mixed Team World Cup Chengdu 2026 Masa 3 AntenaPlay
-https://live77cdn2.antenaplay.ro/live2_srt3/live2_srt3.m3u8
-#EXTINF:-1 tvg-id="ITTFMixedTeamWorldCupChengdu2026Masa4AntenaPlay.ro@SD",ITTF Mixed Team World Cup Chengdu 2026 Masa 4 AntenaPlay
-https://live77cdn2.antenaplay.ro/live2_srt4/live2_srt4.m3u8
 #EXTINF:-1 tvg-id="FILMBOXPlusFestival.pl@HD",FILMBOX+ Festival HD
 https://nosignal1.antenaplay.ro/hls/fb-festival-hd/index.m3u8
 #EXTINF:-1 tvg-id="FightBox.nl@HD",Fight Box HD
@@ -147,7 +141,7 @@ https://stream1.antenaplay.ro/promo/nhl-05-0612/chunklist.m3u8
 #EXTINF:-1 tvg-id="Formula1AntenaPlay.ro@SD",Formula 1 AntenaPlay
 https://stream1.antenaplay.ro/promo/formula-1-abu-dhabi-04-0612/chunklist.m3u8
 #EXTINF:-1 tvg-id="Formula2AntenaPlay.ro@SD",Formula 2 AntenaPlay
-https://stream1.antenaplay.ro/promo/formula-2-abu-dhabi-04-0612/chunklist.m3u8
+https://live77cdn2.antenaplay.ro/live2_srt6/live2_srt6.m3u8
 #EXTINF:-1 tvg-id="iRoast.ro@SD",iRoast
 https://live77cdn2.antenaplay.ro/live2_fast/ch3/stream.m3u8
 #EXTINF:-1 tvg-id="InPuiiMei.ro@SD",In Puii Mei
