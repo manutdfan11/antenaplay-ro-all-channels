@@ -12,46 +12,21 @@ In this m3u playlist u can find all TV Channels from the romanian online platfor
 FIFA U-17 World Cup Qatar 2026 LIVE on AntenaPLAY
 
 
-Program for the Round of 16 games:
+Program for the Quarter-finals games:
 
 
 
-![alt link](https://i.supaimg.com/9132c6b5-1ae8-4ad3-95f7-b0f044851fda/0e739e24-6d6b-490b-badb-01201e2922f6.png)
+![alt link](https://i.supaimg.com/9132c6b5-1ae8-4ad3-95f7-b0f044851fda/049a2157-736e-41ee-b0ad-9da73e3032d2.png)
 
 
 
-Mali vs Venezuela LIVE on FIFA U-17 World Cup 1 AntenaPlay
+Japan vs France LIVE on FIFA U-17 World Cup 1 AntenaPlay
 
 
-Greece vs Senegal LIVE on FIFA U-17 World Cup 2 AntenaPlay
+Italy vs Brazil LIVE on FIFA U-17 World Cup 2 AntenaPlay
 
 
-Serbia vs France LIVE on FIFA U-17 World Cup 1 AntenaPlay
+Mali vs Senegal LIVE on FIFA U-17 World Cup 1 AntenaPlay
 
 
-Japan vs Columbia LIVE on FIFA U-17 World Cup 2 AntenaPlay
-
-
-![alt link](https://assets.antenaplay.ro/2026/12/03/83fBx3RRDTwXpdvqtDLm.jpg)
-
-
-
-
-EURO 2028 qualifying draw LIVE on AntenaPLAY
-
-
-TV stations that show in Romania:
-
-19:00 LIVE on Antena 1, Digi Sport 1
-
-Online platforms that show the draw în Romania:
-
-19:00 LIVE on Tragerea la sorti a preliminariilor EURO 2028 AntenaPlay (AntenaPLAY)
-
-
-
-![alt link](https://assets.antenaplay.ro/2026/11/29/L4EOT1KnfCl0Hub3fPh1.png)
-
-
-
-ITTF Mixed Team World Cup Chengdu 2026 LIVE on AntenaPLAY
+Spain vs Argentina LIVE on FIFA U-17 World Cup 2 AntenaPlay
