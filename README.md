@@ -21,3 +21,22 @@ Program for the Semi-finals games:
 
 
 WTT Finals Hong Kong 2026 LIVE on AntenaPLAY
+
+
+
+
+![alt link](https://assets.antenaplay.ro/2026/12/07/FzoKMcxUf1fBqyYGYgJg.png)
+
+
+NBA Christmas Day LIVE on AntenaPLAY
+
+
+Program:
+
+
+San Antonio Spurs – New York Knicks (25.12, 19:00), 
+
+Miami Heat – Boston Celtics (25.12, 21:30),
+
+Philadelphia 76ers – LA Lakers (26.12, 00:00) 
+all LIVE on NBA AntenaPlay
