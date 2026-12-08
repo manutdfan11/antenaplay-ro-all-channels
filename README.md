@@ -12,21 +12,12 @@ In this m3u playlist u can find all TV Channels from the romanian online platfor
 FIFA U-17 World Cup Qatar 2026 LIVE on AntenaPLAY
 
 
-Program for the Quarter-finals games:
+Program for the Semi-finals games:
 
 
 
-![alt link](https://i.supaimg.com/9132c6b5-1ae8-4ad3-95f7-b0f044851fda/049a2157-736e-41ee-b0ad-9da73e3032d2.png)
+
+![alt link](https://assets.antenaplay.ro/2026/11/24/RrS3YQ9QFdt4GTNlGpWz.png)
 
 
-
-Japan vs France LIVE on FIFA U-17 World Cup 1 AntenaPlay
-
-
-Italy vs Brazil LIVE on FIFA U-17 World Cup 2 AntenaPlay
-
-
-Mali vs Senegal LIVE on FIFA U-17 World Cup 1 AntenaPlay
-
-
-Spain vs Argentina LIVE on FIFA U-17 World Cup 2 AntenaPlay
+WTT Finals Hong Kong 2026 LIVE on AntenaPLAY
