@@ -43,6 +43,8 @@ https://nosignal1.antenaplay.ro/hls/fb-hits-sd/index.m3u8
 https://nosignal1.antenaplay.ro/hls/fb-festival-hd/index.m3u8
 #EXTINF:-1 tvg-id="FightBox.nl@HD",Fight Box HD
 https://nosignal1.antenaplay.ro/hls/fightbox-hd/index.m3u8
+#EXTINF:-1 tvg-id="WTTFinalsHongKong2026AntenaPlay.ro@SD",WTT Finals Hong Kong 2026 AntenaPlay
+https://live77cdn2.antenaplay.ro/live2_srt/live2_srt.m3u8
 #EXTINF:-1 tvg-id="TVR1.ro@SD",TVR 1
 https://hls01ns.antenaplay.ro/hls/tvr-1-hd/index.m3u8
 #EXTINF:-1 tvg-id="TVR2.ro@SD",TVR 2
