@@ -21,7 +21,7 @@ Program for the Semi-finals games:
 FIFA U-17 World Cup Qatar 2026 | Spain vs. Senegal LIVE on FIFA U-17 World Cup 1 AntenaPlay
 
 
-FIFA U-17 World Cup Qatar 2026 | France vs. Italy LIVE on FIFA U-17 World Cup 1 AntenaPlay
+FIFA U-17 World Cup Qatar 2026 | France vs. Italy LIVE on FIFA U-17 World Cup 2 AntenaPlay
 
 
 ![alt link](https://assets.antenaplay.ro/2026/11/24/RrS3YQ9QFdt4GTNlGpWz.png)
