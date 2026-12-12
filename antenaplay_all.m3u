@@ -44,7 +44,7 @@ https://nosignal1.antenaplay.ro/hls/fightbox-hd/index.m3u8
 https://live77cdn2.antenaplay.ro/live2_srt/live2_srt.m3u8
 #EXTINF:-1 tvg-id="TVR1.ro@SD" "tvg-logo="https://assets.antenaplay.ro/2024/07/22/msE9xitXQWi7Mmyu4xoH.png",TVR 1
 https://hls01ns.antenaplay.ro/hls/tvr-1-hd/index.m3u8
-#EXTINF:-1 tvg-id="TVR2.ro@SD" https://assets.antenaplay.ro/2024/07/22/TwGrzs3U6BTzUaU9UACE.png,TVR 2
+#EXTINF:-1 tvg-id="TVR2.ro@SD" "tvg-logo="https://assets.antenaplay.ro/2024/07/22/TwGrzs3U6BTzUaU9UACE.png",TVR 2
 https://hls02ns.antenaplay.ro/hls/tvr-2-hd/index.m3u8
 #EXTINF:-1 tvg-id="TVR3.ro@SD" "tvg-logo="https://assets.antenaplay.ro/2026/03/10/Qf8uGI0yXCrVBln2EQOo.png",TVR 3
 https://hls01ns.antenaplay.ro/hls/tvr-3-sd/index.m3u8
