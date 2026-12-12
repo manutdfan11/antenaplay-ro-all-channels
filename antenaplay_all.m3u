@@ -88,9 +88,9 @@ https://hls01ns.antenaplay.ro/hls/ncn-sd/index.m3u8
 https://hls01ns.antenaplay.ro/hls/tvr-sport-hd/index.m3u8
 #EXTINF:-1 tvg-id="CinemaratonPlus.ro@SD" "tvg-logo="https://assets.antenaplay.ro/2026/03/10/RMNdkVBCTNfsogsYqHaB.png",Cinemaraton Plus
 https://hls02ns.antenaplay.ro/hls/cinemaraton-plus-hd/index.m3u8
-#EXTINF:-1 tvg-id="CineWow.ro@SD",CineWow
+#EXTINF:-1 tvg-id="CineWow.ro@SD" "tvg-logo="https://assets.antenaplay.ro/2026/03/10/KQMcRvWdUPiIYxS8DA3p.png",CineWow
 https://hls01ns.antenaplay.ro/hls/cinewow-sd/index.m3u8
-#EXTINF:-1 tvg-id="NostalgiaTV.ro@SD" "tvg-logo="https://assets.antenaplay.ro/2026/03/10/KQMcRvWdUPiIYxS8DA3p.png",Nostalgia TV
+#EXTINF:-1 tvg-id="NostalgiaTV.ro@SD" "tvg-logo="https://assets.antenaplay.ro/2026/03/10/fX5tvuPLymvvR8lQmwO7.png",Nostalgia TV
 https://hls02ns.antenaplay.ro/hls/nostalgia-hd/index.m3u8
 #EXTINF:-1 tvg-id="BollywoodHD.ro@SD" "tvg-logo="https://assets.antenaplay.ro/2024/06/07/EuM2gmtG9j3UoI8ELtjM.png",Bollywood HD
 https://hls02ns.antenaplay.ro/hls/bollywood-sd/index.m3u8
