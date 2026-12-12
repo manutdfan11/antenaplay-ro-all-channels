@@ -16,13 +16,6 @@ Program for the Final and Third place game:
 
 
 
-![alt link](https://i.supaimg.com/9132c6b5-1ae8-4ad3-95f7-b0f044851fda/8e576d9f-086c-47aa-8932-56c5953a07e2.png)
-
-
-FIA Awards 2026 LIVE on AntenaPLAY
-
-
-
 
 ![alt link](https://assets.antenaplay.ro/2026/11/24/RrS3YQ9QFdt4GTNlGpWz.png)
 
