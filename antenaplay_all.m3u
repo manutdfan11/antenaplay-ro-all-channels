@@ -14,7 +14,7 @@ https://live77cdn2.antenaplay.ro/live2_aws4_sdi12/live2_aws4_sdi12.m3u8
 #EXTINF:-1 tvg-id="ChristmasMagic.ro@SD" "tvg-logo="https://assets.antenaplay.ro/2026/11/26/oefLYSiJ1WU7E06MZBin.png",Christmas Magic
 https://live77cdn2.antenaplay.ro/live2_srt8/live2_srt8.m3u8
 #EXTINF:-1 tvg-id="FIFAU-17WorldCup1AntenaPlay.ro@SD" "tvg-logo="https://assets.antenaplay.ro/2026/11/16/1EE4BhQvQJS0LsvIEfTn.png",FIFA U-17 World Cup 1 AntenaPlay
-https://live77cdn2.antenaplay.ro/live2_srt6/live2_srt6.m3u8
+https://live77cdn2.antenaplay.ro/live2_srt5/live2_srt5.m3u8
 #EXTINF:-1 tvg-id="Ana,Mi-aifostscrisainADN.ro@SD" "tvg-logo="https://assets.antenaplay.ro/2026/10/27/oDTW2ttE9pSScNLbzd3r.png",Ana, Mi-ai fost scrisa in ADN
 https://live77cdn2.antenaplay.ro/live2_sdi16/live2_sdi16.m3u8
 #EXTINF:-1 tvg-id="Mireasa.ro@SD" "tvg-logo="https://assets.antenaplay.ro/2023/04/13/7dwdqugZXsypruMcx2Tl.png",Mireasa
@@ -134,9 +134,9 @@ https://stream1.antenaplay.ro/zurtv/rfmprem/chunklist.m3u8
 #EXTINF:-1 tvg-id="AntenaSport.ro@SD" "tvg-logo="https://assets.antenaplay.ro/2024/01/19/mwwUJ1mM52o5p6Wx3H5Z.png",Antena Sport
 https://stream1.antenaplay.ro/as/AS.ro/chunklist.m3u8
 #EXTINF:-1 tvg-id="NBAAntenaPlay.ro@SD" "tvg-logo="https://assets.antenaplay.ro/2024/10/25/HmBMStln2f1qwN0tAXpG.png",NBA AntenaPlay
-https://live77cdn2.antenaplay.ro/live2_srt5/live2_srt5.m3u8
+https://stream1.antenaplay.ro/promo/nba-meci/chunklist.m3u8
 #EXTINF:-1 tvg-id="NHLAntenaPlay.ro@SD" "tvg-logo="https://assets.antenaplay.ro/2024/10/25/SN0nevshXwKDcZ2Tw1jm.png",NHL AntenaPlay
-https://stream1.antenaplay.ro/promo/nhl-12-1312/chunklist.m3u8
+https://live77cdn2.antenaplay.ro/live2_srt6/live2_srt6.m3u8
 #EXTINF:-1 tvg-id="iRoast.ro@SD" "tvg-logo="https://assets.antenaplay.ro/2026/05/07/1CKR5EoJo1qeSZCe9lkT.png",iRoast
 https://live77cdn2.antenaplay.ro/live2_fast/ch3/stream.m3u8
 #EXTINF:-1 tvg-id="InPuiiMei.ro@SD" "tvg-logo="https://assets.antenaplay.ro/2026/05/07/aUyRzOHx0tkHM6SXjA9K.png",In Puii Mei
