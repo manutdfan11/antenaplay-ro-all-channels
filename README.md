@@ -28,3 +28,10 @@ Miami Heat – Boston Celtics (25.12, 21:30),
 
 Philadelphia 76ers – LA Lakers (26.12, 00:00) 
 all LIVE on NBA AntenaPlay
+
+
+
+![alt link](https://assets.antenaplay.ro/2026/12/17/LWJcuDZXOJcqXWtXeRTx.png)
+
+
+WTT Champions Shanghai 2027 LIVE on AntenaPLAY
