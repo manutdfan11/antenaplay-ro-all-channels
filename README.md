@@ -22,12 +22,8 @@ NBA Christmas Day LIVE on AntenaPLAY
 Program:
 
 
-San Antonio Spurs – New York Knicks (25.12, 19:00), 
+![alt link](https://i.supaimg.com/9132c6b5-1ae8-4ad3-95f7-b0f044851fda/320d67e7-d220-4ddd-89db-f6b6dff0f469.png)
 
-Miami Heat – Boston Celtics (25.12, 21:30),
-
-Philadelphia 76ers – LA Lakers (26.12, 00:00) 
-all LIVE on NBA AntenaPlay
 
 
 
