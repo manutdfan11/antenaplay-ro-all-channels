@@ -1,6 +1,6 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="Insulanonstop.ro@SD" "tvg-logo="https://assets.antenaplay.ro/2026/08/20/DlZIyQ0kSAH3YYj30Ovi.png",Insula non stop
-https://live77cdn2.antenaplay.ro/live2_sdi05/live2_sdi05.m3u8
+https://live77cdn2.antenaplay.ro/live2_srt8/live2_srt8.m3u8
 #EXTINF:-1 tvg-id="Antena1.ro@SD" "tvg-logo="https://assets.antenaplay.ro/2023/08/17/s7ORLTEcvXhoMzR9L22V.png",Antena 1
 https://live77cdn2.antenaplay.ro/live2_aws4_sdi01/live2_aws4_sdi01_5000k.m3u8
 #EXTINF:-1 tvg-id="Antena3CNN.ro@SD" "tvg-logo="https://assets.antenaplay.ro/2023/04/13/1aJdsf9lZT4qUWnGKSFU.png",Antena 3 CNN
@@ -9,18 +9,20 @@ https://live77cdn2.antenaplay.ro/live2_aws4_sdi02/live2_aws4_sdi02_5000k.m3u8
 https://live77cdn2.antenaplay.ro/live2_aws4_sdi10/live2_aws4_sdi10.m3u8
 #EXTINF:-1 tvg-id="HappyChannel.ro@SD" "tvg-logo="https://assets.antenaplay.ro/2023/04/13/H0fKKFm3tVK8W5WgPvRt.png",Happy Channel
 https://live77cdn2.antenaplay.ro/live2_aws4_sdi12/live2_aws4_sdi12.m3u8
-#EXTINF:-1 tvg-id="ChristmasMagic.ro@SD" "tvg-logo="https://assets.antenaplay.ro/2026/11/26/oefLYSiJ1WU7E06MZBin.png",Christmas Magic
-https://live77cdn2.antenaplay.ro/live2_sdi03/live2_sdi03.m3u8
 #EXTINF:-1 tvg-id="Mireasa.ro@SD" "tvg-logo="https://assets.antenaplay.ro/2023/04/13/7dwdqugZXsypruMcx2Tl.png",Mireasa
 https://live77cdn2.antenaplay.ro/live2_mireasaunu/live2_mireasaunu.m3u8
-#EXTINF:-1 tvg-id="ComedyPlay.ro@SD" "tvg-logo="https://assets.antenaplay.ro/2023/04/13/AUZDYJFeAKhziBVlUWTK.png",Comedy Play
-https://stream1.antenaplay.ro/live/ComedyPlay/chunklist.m3u8
 #EXTINF:-1 tvg-id="MireasaPlus.ro@SD" "tvg-logo="https://assets.antenaplay.ro/2023/04/13/Xupo2qlnOHckDXhaOOCU.png",Mireasa Plus
 https://live77cdn2.antenaplay.ro/live2_mireasadoi/live2_mireasadoi.m3u8
 #EXTINF:-1 tvg-id="MireasaExtra.ro@SD" "tvg-logo="https://assets.antenaplay.ro/2023/04/13/D00QDBpcUqFub2Hgh11C.png",Mireasa Extra
 https://stream1.antenaplay.ro/live/MireasaExtra/playlist.m3u8
+#EXTINF:-1 tvg-id="PowerCoupleNonStop.ro@SD" "tvg-logo="https://assets.antenaplay.ro/2026/12/28/tRonTx2dfNVOX8uFbIZ2.png",Power Couple Non Stop
+https://live77cdn2.antenaplay.ro/live2_sport05/live2_sport05.m3u8
+#EXTINF:-1 tvg-id="SurvivorNonStop.ro@SD" "tvg-logo="https://assets.antenaplay.ro/2026/12/28/PPzQKrA4AYCAuDhfcGTm.png",Survivor Non Stop
+https://live77cdn2.antenaplay.ro/live2_sdi16/live2_sdi16.m3u8
 #EXTINF:-1 tvg-id="Chefiro.ro@SD" "tvg-logo="https://assets.antenaplay.ro/2026/06/05/IX530VlrOnRp27KMRAnV.png",Chefi.ro
 https://live77cdn2.antenaplay.ro/live2_aws4_sdi13/live2_aws4_sdi13.m3u8
+#EXTINF:-1 tvg-id="ComedyPlay.ro@SD" "tvg-logo="https://assets.antenaplay.ro/2023/04/13/AUZDYJFeAKhziBVlUWTK.png",Comedy Play
+https://stream1.antenaplay.ro/live/ComedyPlay/chunklist.m3u8
 #EXTINF:-1 tvg-id="FILMBOXPlusOne.pl@Romania" "tvg-logo="https://assets.antenaplay.ro/2026/07/10/lnC5cV0G4eMdHQGMEm1c.png",FILMBOX+ One Romania
 https://nosignal1.antenaplay.ro/hls/fb-one-sd/index.m3u8
 #EXTINF:-1 tvg-id="FILMBOXPlusComedy.pl@Romania" "tvg-logo="https://assets.antenaplay.ro/2026/07/10/jXnhcGPEWINZFXIzeo2a.png",FILMBOX+ Comedy Romania
@@ -146,7 +148,3 @@ https://live77cdn2.antenaplay.ro/live2_fast/ch4/stream.m3u8
 https://live77cdn2.antenaplay.ro/live2_sdi06/live2_sdi06.m3u8
 #EXTINF:-1 tvg-id="AccesDirect.ro@SD" "tvg-logo="https://assets.antenaplay.ro/2026/05/07/BBOXtLtkSKfKAK5pSBag.png",Acces Direct
 https://live77cdn2.antenaplay.ro/live2_fast/ch6/stream.m3u8
-#EXTINF:-1 tvg-id="PowerCoupleNonStop.ro@SD" "tvg-logo="https://assets.antenaplay.ro/2026/12/28/tRonTx2dfNVOX8uFbIZ2.png",Power Couple Non Stop
-https://live77cdn2.antenaplay.ro/live2_sport05/live2_sport05.m3u8
-#EXTINF:-1 tvg-id="SurvivorNonStop.ro@SD" "tvg-logo="https://assets.antenaplay.ro/2026/12/28/PPzQKrA4AYCAuDhfcGTm.png",Survivor Non Stop
-https://live77cdn2.antenaplay.ro/live2_sdi16/live2_sdi16.m3u8
