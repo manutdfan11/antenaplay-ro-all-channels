@@ -1,6 +1,6 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="Insulanonstop.ro@SD" "tvg-logo="https://assets.antenaplay.ro/2026/08/20/DlZIyQ0kSAH3YYj30Ovi.png",Insula non stop
-https://live77cdn2.antenaplay.ro/live2_srt8/live2_srt8.m3u8
+https://live77cdn2.antenaplay.ro/live2_fast/ch9/stream.m3u8
 #EXTINF:-1 tvg-id="Antena1.ro@SD" "tvg-logo="https://assets.antenaplay.ro/2023/08/17/s7ORLTEcvXhoMzR9L22V.png",Antena 1
 https://live77cdn2.antenaplay.ro/live2_aws4_sdi01/live2_aws4_sdi01_5000k.m3u8
 #EXTINF:-1 tvg-id="Antena3CNN.ro@SD" "tvg-logo="https://assets.antenaplay.ro/2023/04/13/1aJdsf9lZT4qUWnGKSFU.png",Antena 3 CNN
